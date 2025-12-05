@@ -56,4 +56,17 @@ QuantileTransformer transform:
   <img src="./images/quantile.png" alt="Pair Plot" width="800" height="250">
 
 
-### Analyze correlation between features and price
+### Analyze correlation between features
+
+  <img src="./images/heatmap-numeric.png" alt="Pair Plot" width="500" height="500">
+
+In determining which model produced the most accurate results, each model was compared. 
+Results showed Logistic Regression to be the winner.
+
+| model_name             | train_time (s)  | train_acc  | test_acc  |
+|------------------------|-----------------|------------|-----------|
+| Dummy                  | 0.004693        | 0.887344   | 0.887351  |
+| K-Nearest Neighbors    | 0.005613        | 0.916024   | 0.896698  |
+| Logistic Regression    | 0.730419        | 0.909590   | 0.912600  |
+| Decision Tree          | 0.428155        | 1.000      | 0.893542  |
+| Support Vector Machine | 26.220433       | 0.917147   | 0.911386  |
